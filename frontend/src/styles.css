@@ -1,0 +1,60 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #101418;
+  background: linear-gradient(145deg, #f8fbff, #f2f5fb);
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #d8dee9;
+}
+
+.top-nav nav {
+  display: flex;
+  gap: 12px;
+}
+
+main {
+  padding: 24px;
+}
+
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+input,
+textarea,
+button {
+  display: block;
+  margin: 8px 0;
+  width: 100%;
+  max-width: 520px;
+  padding: 8px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #8aa1b8;
+  background: #ebf3fc;
+}
